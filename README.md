@@ -1,16 +1,36 @@
-# React + Vite
+# 🧑‍💻 Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+프론트엔드와 백엔드를 모두 경험하며  
+서비스의 전체 흐름을 이해하는 개발자 **진가연**입니다.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🌐 Live Demo
+👉 https://portfolio-pi-topaz-91.vercel.app
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📌 About
+이 프로젝트는 개인 포트폴리오 웹사이트로,  
+자기소개, 기술 스택, 프로젝트 경험을 한눈에 볼 수 있도록 제작했습니다.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠 Tech Stack
+- React
+- Vite
+- Styled-components
+- JavaScript (ES6+)
+
+---
+
+## ✨ Features
+- 자기소개 및 개발자 프로필
+- 기술 스택 정리
+- 프로젝트 목록 및 상세 설명
+- 반응형 UI (모바일 지원)
+
+---
+
+## 🚀 Deployment
+- Vercel을 이용한 배포
